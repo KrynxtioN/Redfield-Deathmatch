@@ -1,230 +1,198 @@
-# Redfield Deathmatch
+<a name="top"></a>
 
-**A feature-rich multiplayer deathmatch gamemode for Multi Theft Auto: San Andreas (MTA:SA).**
+<div align="center">
 
-Redfield Deathmatch is a PvP-focused gamemode for **Multi Theft Auto: San Andreas**, featuring multiple competitive arenas, customizable player lobbies and persistent character progression.
+# 🎯 Redfield Deathmatch
 
-The gamemode combines team-based combat, Free-for-All battles, an in-game economy, achievements, unlockable skins, lootboxes and VIP features into a competitive multiplayer experience.
+**A competitive PvP gamemode for Multi Theft Auto: San Andreas**
+
+[🎬 Watch gameplay](https://youtu.be/w5DOkOPpvhg)　·　[✨ Features](#gameplay)　·　[📸 Screenshots](#gallery)　·　[⚙️ Installation](#setup)
+
+</div>
+
+## 🔥 Welcome to the arena
+
+Two players left. Your teammates are watching from spectator mode. Somewhere around the corner, the last Yakuza player is waiting for you to make the first move.
+
+That’s a round of **Tactics**. For a change of pace, invite your friends to a private **Deagle** lobby or take an M4 into **Deathmatch**. In both Free-for-All arenas, everyone’s a target.
+
+> 🏆 **Chasing the top spot?** Each arena tracks your progress separately. Check your stats after a few rounds and see where you play best.
 
 ---
+
+<a name="gameplay"></a>
 
 ## ✨ Features
 
 ### ⚔️ Tactics Arena
 
-Tactics Arena is a team-based PvP mode in which **Angels of Death** and **Yakuza** compete against each other across multiple maps.
+The **Angels of Death** face the **Yakuza** in round-based team combat. Teams are assigned automatically, and maps rotate between matches. VIP players with the right rank can choose the map.
 
-- Automatic team distribution
-- Round-based gameplay
-- Automatic map rotation
-- Individual kill, death and damage tracking
-- Performance-based rewards
-- Spectator system
-- MVP tracking
-- VIP-based map selection
+Watch the rest of the round as a spectator if you go down early. Tactics tracks individual kills, deaths, damage, and MVP honors, with rewards based on your performance.
 
 ### 🔫 Deagle Arena
 
-Deagle Arena is a **Free-for-All mode** focused exclusively on Desert Eagle combat.
+**One weapon. No teammates.** Every player carries a Desert Eagle in this Free-for-All arena.
 
-Players can create and customize their own lobbies with the following options:
-
-- Custom lobby names
-- Adjustable player limits
-- Password-protected lobbies
-- Custom welcome messages
-- Map selection
-- Additional VIP lobby features
+Create a lobby, pick a map, and set the player limit. Give the room a name and a welcome message, then add a password if you want to keep the match between friends. VIP ranks unlock more lobby options.
 
 ### 💥 Deathmatch Arena
 
-Deathmatch Arena offers classic **Free-for-All combat** with multiple weapons and customizable player lobbies.
+Bring a **Desert Eagle, MP5, M4, or rifle** into a classic Free-for-All. Try the MP5 in tight spaces or take the rifle somewhere with a clear line of sight.
 
-- Desert Eagle, MP5, M4 and Rifle
-- Custom lobby creation
-- Adjustable lobby settings
-- Multiple playable maps
-- VIP-exclusive lobby options
+Host your own lobby, adjust the settings, and choose from multiple maps. VIP players get additional ways to customize the match.
 
-### 👤 Accounts & Player Progression
+### 🎮 Beyond the arena
 
-- Account registration and login
-- Persistent MySQL player data
-- Player money and GDM Coins
-- Playtime tracking
-- Kill, death and damage statistics
-- Individual arena progression
-- Unlocked character skins
-- VIP status management
-- MVP statistics
+<details>
+<summary>👤 <strong>Accounts &amp; player progression</strong></summary>
 
-### 💰 Economy & Coins
+Register once and sign in to pick up where you left off. MySQL stores your arena progress, playtime, money, GDM Coins, unlocked skins, and VIP status between sessions.
 
-- Money rewards for kills and damage
-- Tactics match rewards
-- Payday system
-- Minigame rewards
-- GDM Coins premium currency
-- Weapon shop
+</details>
 
-### 📦 Lootboxes & Skins
+<details>
+<summary>💰 <strong>Money &amp; GDM Coins</strong></summary>
 
-- Unlockable GTA:SA character skins
-- Multiple rarity levels, from Common to Mythic
-- Permanent skin unlocks
-- Skin selection system
-- Lootbox rewards
-- Free lootbox distribution under certain conditions
+Earn money for kills and damage dealt. Tactics matches, paydays, and minigames offer more ways to earn rewards. Visit the weapon shop between rounds and track your GDM Coins, the game’s premium currency, separately from your cash.
 
-### 💎 VIP System
+</details>
 
-Redfield Deathmatch features three VIP ranks, each offering additional gameplay benefits and customization options.
+<details>
+<summary>📦 <strong>Lootboxes &amp; skins</strong></summary>
 
-- Bronze VIP
-- Silver VIP
-- Gold VIP
+Open lootboxes to unlock GTA: San Andreas character skins ranging from **Common** to **Mythic**. Every skin you unlock stays in your collection, so you can switch back to an old favorite at any time.
 
-Depending on the VIP rank, players can receive:
+You can also earn free lootboxes when you meet the in-game requirements.
 
-- Increased lobby player limits
-- Persistent lobby settings
-- Additional playable maps
-- Improved gameplay rewards
-- Shop discounts
-- Tactics map selection
+</details>
 
-### 🏆 Achievements & Statistics
+<details>
+<summary>💎 <strong>VIP ranks</strong></summary>
 
-- Persistent achievement system
-- Progression milestones
-- Arena-specific statistics
-- Kill, death and damage tracking
-- Playtime statistics
-- Player leaderboards
+**Bronze**, **Silver**, and **Gold** offer different perks. Depending on your rank, you can host larger lobbies, save your lobby settings, play additional maps, or choose the next Tactics map.
 
-### 🎮 Additional Gameplay Systems
+Other rank benefits include higher rewards and shop discounts.
 
-- Random chat minigames
-- Custom damage and hit handling
-- Spectator functionality
-- Tutorial and help system
+</details>
 
-### 🛡️ Administration
+<details>
+<summary>🏆 <strong>Achievements &amp; statistics</strong></summary>
 
-- Administration system
-- Server management functionality
+Unlock achievements as you reach milestones. Compare your kills, deaths, and damage across arenas, check your playtime and MVP count, and see where you stand on the leaderboards.
 
-### 🖥️ User Interface
+</details>
 
-- Custom HUD
-- Scoreboard
-- Custom nametags
-- Notifications and infoboxes
-- Custom chat system
-- German and English language support
+<details>
+<summary>🎲 <strong>Minigames, spectating &amp; combat</strong></summary>
+
+Keep an eye on chat for random minigames, or switch to spectator mode to watch other players. The gamemode uses custom logic to register hits and calculate damage.
+
+</details>
+
+<details>
+<summary>🖥️ <strong>Interface &amp; languages</strong></summary>
+
+Choose **English or German** and get started with the tutorial and help menu. A custom HUD, scoreboard, and player name tags keep match information in view. Custom chat, notifications, and info boxes carry messages during play.
+
+</details>
+
+<details>
+<summary>🛡️ <strong>Server administration</strong></summary>
+
+Staff can manage the server through the gamemode’s built-in administration tools.
+
+</details>
 
 ---
 
+<a name="setup"></a>
+
 ## ⚙️ Installation
 
-### Requirements
+You’ll need an MTA:SA server and a MySQL database.
 
-- Multi Theft Auto: San Andreas server
-- MySQL database
+### 1. Install the resource
 
-### Setup
-
-**1. Download the repository**
-
-Clone the repository or download the source code.
-
-**2. Install the resource**
-
-Place the gamemode inside your MTA server's `resources` directory.
+Clone or download the repository. Place the gamemode in your server’s `resources` directory.
 
 ```text
 resources/
 └── RedfieldDeathmatch/
 ```
 
-**3. Set up the database**
+### 2. Configure MySQL
 
-Create a MySQL database and import or create the required database tables.
+1. Create a MySQL database for the gamemode.
+2. Import the database schema or create the required tables manually.
+3. Open `RegisterLogin/sRegisterLogin.lua` and update the connection settings to match your database.
 
-**4. Configure the database connection**
+### 3. Start the gamemode
 
-Open the following file:
-
-```text
-RegisterLogin/sRegisterLogin.lua
-```
-
-Update the database connection settings to match your server environment.
-
-**5. Start the resource**
-
-Start the gamemode using your MTA server console.
+Run this command in the MTA server console.
 
 ```text
 start RedfieldDeathmatch
 ```
 
-**6. Verify the installation**
+### 4. Verify the installation
 
-Check the server console for errors and ensure that the database connection and required systems are functioning correctly.
+Check the console for startup errors and MySQL connection failures. Register a test account, play a round, and sign back in to confirm that your arena statistics persist.
 
 ---
 
-## 🎬 Media
+<a name="gallery"></a>
 
-- **[Watch Gameplay on YouTube](https://youtu.be/w5DOkOPpvhg)**
+## 📸 Screenshots
 
-### Screenshots
-
-A collection of screenshots showcasing the gamemode's arenas, interfaces and gameplay features.
+[Watch the gameplay video on YouTube](https://youtu.be/w5DOkOPpvhg)
 
 <p align="center">
-  <img src="Screenshots/1.png" width="350">
-  <img src="Screenshots/2.png" width="350">
-  <img src="Screenshots/3.png" width="350">
-  <img src="Screenshots/4.png" width="350">
-  <img src="Screenshots/5.png" width="350">
-  <img src="Screenshots/6.png" width="350">
+  <img src="Screenshots/1.png" width="48%" alt="Redfield Deathmatch screenshot 1">
+  <img src="Screenshots/2.png" width="48%" alt="Redfield Deathmatch screenshot 2">
+  <img src="Screenshots/3.png" width="48%" alt="Redfield Deathmatch screenshot 3">
+  <img src="Screenshots/4.png" width="48%" alt="Redfield Deathmatch screenshot 4">
+  <img src="Screenshots/5.png" width="48%" alt="Redfield Deathmatch screenshot 5">
+  <img src="Screenshots/6.png" width="48%" alt="Redfield Deathmatch screenshot 6">
 </p>
 
 <details>
-<summary><b>View More Screenshots</b></summary>
+<summary>📷 <strong>View 15 more screenshots</strong></summary>
 
 <p align="center">
-  <img src="Screenshots/7.png" width="350">
-  <img src="Screenshots/8.png" width="350">
-  <img src="Screenshots/9.png" width="350">
-  <img src="Screenshots/10.png" width="350">
-  <img src="Screenshots/11.png" width="350">
-  <img src="Screenshots/12.png" width="350">
-  <img src="Screenshots/13.png" width="350">
-  <img src="Screenshots/14.png" width="350">
-  <img src="Screenshots/15.png" width="350">
-  <img src="Screenshots/16.png" width="350">
-  <img src="Screenshots/17.png" width="350">
-  <img src="Screenshots/18.png" width="350">
-  <img src="Screenshots/19.png" width="350">
-  <img src="Screenshots/20.png" width="350">
-  <img src="Screenshots/21.png" width="350">
+  <img src="Screenshots/7.png" width="48%" alt="Redfield Deathmatch screenshot 7">
+  <img src="Screenshots/8.png" width="48%" alt="Redfield Deathmatch screenshot 8">
+  <img src="Screenshots/9.png" width="48%" alt="Redfield Deathmatch screenshot 9">
+  <img src="Screenshots/10.png" width="48%" alt="Redfield Deathmatch screenshot 10">
+  <img src="Screenshots/11.png" width="48%" alt="Redfield Deathmatch screenshot 11">
+  <img src="Screenshots/12.png" width="48%" alt="Redfield Deathmatch screenshot 12">
+  <img src="Screenshots/13.png" width="48%" alt="Redfield Deathmatch screenshot 13">
+  <img src="Screenshots/14.png" width="48%" alt="Redfield Deathmatch screenshot 14">
+  <img src="Screenshots/15.png" width="48%" alt="Redfield Deathmatch screenshot 15">
+  <img src="Screenshots/16.png" width="48%" alt="Redfield Deathmatch screenshot 16">
+  <img src="Screenshots/17.png" width="48%" alt="Redfield Deathmatch screenshot 17">
+  <img src="Screenshots/18.png" width="48%" alt="Redfield Deathmatch screenshot 18">
+  <img src="Screenshots/19.png" width="48%" alt="Redfield Deathmatch screenshot 19">
+  <img src="Screenshots/20.png" width="48%" alt="Redfield Deathmatch screenshot 20">
+  <img src="Screenshots/21.png" width="48%" alt="Redfield Deathmatch screenshot 21">
 </p>
 
 </details>
 
 ---
 
-## 📊 Project Statistics
+## 📊 Project statistics
 
 | Metric | Count |
-|---|---:|
-| Lua Files | 40 |
-| Additional Files | 363 |
+| --- | ---: |
+| Lua files | 40 |
+| Other files | 363 |
 | Functions | 313 |
 | Lines | 5,583 |
 | Characters | 266,772 |
-| Comment Lines | 367 |
-| Comment Characters | 5,027 |
+| Comment lines | 367 |
+| Comment characters | 5,027 |
+
+<p align="center"><b>🎯 See you in the arena.</b></p>
+
+[↑ Back to top](#top)
